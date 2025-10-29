@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 100%;
+}
+
+.bg-sunny{
+    background-image: url('./assets/clear-day.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-clear-night{
+    background-image: url('./assets/clear-night.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-cloudy-day{
+    background-image: url('./assets/cloud-day.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-cloudy-night{
+    background-image: url('./assets/cloud-night.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-rain-day{
+    background-image: url('./assets/rain-day.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-rain-night{
+    background-image: url('./assets/rain-night.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-thunderstrom{
+    background-image: url('./assets/thunderstrom.webp');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-snow-day{
+    background-image: url('./assets/snow-day.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-snow-night{
+    background-image: url('./assets/snow-night.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-fog-day{
+    background-image: url('./assets/fog-day.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.bg-fog-night{
+    background-image: url('./assets/fog-night.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+.default{
+    background-image: url('./assets/default.jpg');
+    background-size: cover;
+    background-position: bottom;
+    transition: 0.4s ease;
+    min-height: 100vh;
+}
+
+main{
+    min-height: 100vh;
+    padding: 25px;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.75));
+}
+
+.search-box{
+    width: 100%;
+    margin: 0 0 75px;
+}
+
+.search-box .search-bar{
+    display: block;
+    width: 100%;
+    padding: 15px;
+    appearance: none;
+    background: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 0px 0px 16px 16px;
+    margin-top: -25px;
+    box-shadow: 0px 5px rgba(0, 0, 0, 0.2);
+    color: #313131;
+    font-size: 20px;
+    transition: 0.4s ease;
+}
+
+.search-box .search-bar:focus{
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.location-box .location{
+    color: #fff;
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    text-shadow: 0 1px rgba(50, 50, 70,0.5);
+    padding-bottom: 10px;
+}
+
+.location-box .date{
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+    font-style: italic;
+    text-shadow: 0 2px rgba(50, 50, 70,0.5);
+}
+
+.weather-box{
+    text-align: center;
+
+}
+
+.weather-box .temp{
+    position: relative;
+    display: inline-block;
+    margin: 30px auto;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 15px 25px;
+    color: #fff;
+    font-size: 100px;
+    font-weight: 900;
+    text-shadow: 3px 6px rgba(50, 50, 70,0.5);
+    text-align: center;
+    box-shadow: 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.weather-box .weather{
+    color: #fff;
+    text-shadow: 3px 6px rgba(50, 50, 70, 0.5);
+    font-size: 48px;
+    font-weight: 700;
+}
